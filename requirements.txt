@@ -1,0 +1,15 @@
+# Requirements for CA IDMS Knowledge Base Chat App and MCP Server
+
+# AWS SDK
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Chat Application
+streamlit>=1.32.0
+
+# MCP Server (Model Context Protocol SDK)
+# Install from PyPI when available, or use: pip install mcp
+# For now, MCP can be installed separately if needed
+
+# Utilities
+python-dotenv>=1.0.0

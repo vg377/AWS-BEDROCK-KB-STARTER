@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ca-idms-kb": {
+      "command": "/Users/gopisankar.vadivelu/Library/CloudStorage/OneDrive-Slalom/Documents/aws-bedrock-kb-starter/.venv-mcp/bin/python3",
+      "args": [
+        "/Users/gopisankar.vadivelu/Library/CloudStorage/OneDrive-Slalom/Documents/aws-bedrock-kb-starter/mcp_server.py"
+      ],
+      "env": {
+        "AWS_REGION": "us-east-1"
+      }
+    }
+  }
+}

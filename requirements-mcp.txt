@@ -1,0 +1,12 @@
+# Requirements for MCP Server
+
+# AWS SDK (with CRT support for SSO login)
+boto3>=1.34.0
+botocore[crt]>=1.34.0
+
+# MCP Server SDK
+# Install using: pip install mcp
+# Or from source: pip install git+https://github.com/modelcontextprotocol/python-sdk.git
+
+# Utilities
+python-dotenv>=1.0.0

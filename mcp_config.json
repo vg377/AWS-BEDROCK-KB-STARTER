@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ca-idms-kb": {
+      "command": "python3",
+      "args": [
+        "/Users/gopisankar.vadivelu/Library/CloudStorage/OneDrive-Slalom/Documents/aws-bedrock-kb-starter/mcp_server.py"
+      ],
+      "description": "CA IDMS Knowledge Base - Search and query CA IDMS documentation",
+      "env": {
+        "AWS_REGION": "us-east-1"
+      }
+    }
+  }
+}
